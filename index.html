@@ -104,12 +104,12 @@
     </div>
   </header>
 
-  <!-- HERO PRINCIPAL -->
+  <!-- HERO PRINCIPAL (SIN FOTO DE MANZANA + BOTÓN LLAMATIVO ÚLTIMAS NOTICIAS) -->
   <section id="inicio" class="hero-pattern pt-10 pb-20 lg:pt-16 lg:pb-24 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
         <!-- Columna Texto -->
-        <div class="lg:col-span-6 space-y-6">
+        <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 bg-ghmNavy/10 text-ghmNavy px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold">
             <span class="w-2.5 h-2.5 rounded-full bg-ghmRed"></span>
             Educación Pública de Calidad en Osorno
@@ -117,14 +117,26 @@
           <h1 class="font-heading font-black text-3xl sm:text-5xl lg:text-[3.25rem] text-ghmNavy leading-[1.12]">
             Formando estudiantes con <span class="text-ghmRed">valores</span>, conocimiento y futuro
           </h1>
-          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl">
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
             En la <strong>Escuela García Hurtado de Mendoza</strong> acompañamos el desarrollo integral desde Educación Parvularia (NT1-NT2) hasta 8° Año Básico, promoviendo la inclusión, el pensamiento crítico y el orgullo por nuestra comunidad osornina.
           </p>
+
+          <!-- Botones de Acción (Incluye Botón Llamativo Últimas Noticias) -->
           <div class="flex flex-wrap items-center gap-4 pt-2">
-            <button onclick="openAdmissionModal()" class="bg-ghmNavy hover:bg-ghmNavyDark text-white font-bold px-7 py-3.5 rounded-full shadow-lg shadow-ghmNavy/20 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+            <a href="#noticias" class="btn-news-highlight inline-flex items-center gap-3 bg-gradient-to-r from-ghmRed to-[#b8040f] hover:from-[#c70510] hover:to-ghmRed text-white font-heading font-black text-base sm:text-lg px-8 py-4 rounded-full shadow-xl transition-all transform hover:-translate-y-1">
+              <span class="relative flex h-3.5 w-3.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-ghmGold opacity-85"></span>
+                <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-ghmGold"></span>
+              </span>
+              Últimas Noticias
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+
+            <button onclick="openAdmissionModal()" class="bg-ghmNavy hover:bg-ghmNavyDark text-white font-bold px-7 py-4 rounded-full shadow-lg shadow-ghmNavy/20 transition-all transform hover:-translate-y-0.5 cursor-pointer">
               Postular / Agendar Visita
             </button>
-            <a href="#niveles" class="bg-white hover:bg-ghmGold/20 text-ghmNavy border-2 border-ghmNavy font-bold px-7 py-3.5 rounded-full transition-colors">
+
+            <a href="#niveles" class="bg-white hover:bg-ghmGold/20 text-ghmNavy border-2 border-ghmNavy font-bold px-6 py-3.5 rounded-full transition-colors">
               Conocer Niveles
             </a>
           </div>
@@ -146,28 +158,28 @@
           </div>
         </div>
 
-        <!-- Columna Visual con Emblema Flotante -->
-        <div class="lg:col-span-6 relative">
-          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+        <!-- Columna Derecha: Tarjeta Institucional con Emblema Oficial (Reemplaza la foto de la manzana) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-2xl border-4 border-ghmGold text-center relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-2 bg-ghmNavy"></div>
             <img
-              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80"
-              alt="Estudiantes aprendiendo en sala de clases"
-              class="w-full h-[360px] sm:h-[440px] object-cover"
+              src="assets/img/emblema-ghm.svg"
+              alt="Emblema Oficial Escuela García Hurtado de Mendoza"
+              class="w-40 h-40 sm:w-48 sm:h-48 mx-auto mb-5 drop-shadow-md transition-transform duration-300 hover:scale-105"
             />
-            <div class="absolute inset-0 bg-gradient-to-t from-ghmNavy/65 via-transparent to-transparent"></div>
-            <div class="absolute bottom-5 left-5 right-5 text-white">
-              <p class="font-heading font-bold text-lg">Aprendizaje activo y convivencia escolar</p>
-              <p class="text-xs sm:text-sm text-slate-200">Talleres deportivos, artísticos, científicos y apoyo psicopedagógico permanente.</p>
-            </div>
-          </div>
-
-          <!-- Tarjeta Flotante con el Emblema Oficial -->
-          <div class="hidden sm:flex items-center gap-3.5 bg-white p-3.5 pr-5 rounded-2xl shadow-xl border-2 border-ghmGold absolute -bottom-6 -left-6 max-w-xs">
-            <img src="assets/img/emblema-ghm.svg" alt="Insignia Escuela García Hurtado de Mendoza" class="w-16 h-16 shrink-0" />
-            <div>
-              <span class="text-[11px] font-extrabold uppercase tracking-wider text-ghmRed block">Sello Institucional</span>
-              <p class="font-heading font-extrabold text-sm text-ghmNavy leading-snug">Tradición, Saber y Compromiso en Osorno</p>
-            </div>
+            <span class="inline-block bg-ghmNavy text-ghmGold text-xs font-extrabold uppercase tracking-widest px-3.5 py-1 rounded-full mb-2">
+              Sello Institucional • Osorno
+            </span>
+            <h2 class="font-heading font-black text-2xl text-ghmNavy leading-tight">
+              Tradición, Saber y Compromiso
+            </h2>
+            <p class="text-slate-600 text-sm mt-2.5 mb-6 leading-relaxed">
+              Entérate de nuestras actividades escolares, comunicados oficiales para apoderados y logros de nuestra comunidad educativa.
+            </p>
+            <a href="#noticias" class="inline-flex items-center justify-center gap-2 w-full bg-ghmGold hover:bg-ghmGoldHover text-ghmNavy font-heading font-black py-3.5 px-6 rounded-2xl shadow-md transition-all transform hover:-translate-y-0.5">
+              <svg class="w-5 h-5 text-ghmRed" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+              Ver Últimas Noticias y Eventos
+            </a>
           </div>
         </div>
       </div>
@@ -352,7 +364,7 @@
         <div>
           <span class="text-ghmRed font-extrabold text-xs uppercase tracking-widest">Vida Escolar en Osorno</span>
           <h2 class="font-heading font-black text-3xl sm:text-4xl text-ghmNavy mt-2">
-            Noticias y Actividades
+            Últimas Noticias y Actividades
           </h2>
         </div>
         <p class="text-slate-600 text-sm sm:text-base max-w-md">
