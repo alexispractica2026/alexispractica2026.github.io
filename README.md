@@ -1,6 +1,8 @@
-# Sitio Web Institucional - Escuela García Hurtado de Mendoza (Osorno) - v4
+# Sitio Web Institucional - Escuela García Hurtado de Mendoza (Osorno) - v5
 
-Actualización v4:
-- Fotografía real de la fachada de la Escuela García Hurtado de Mendoza integrada como fondo de la portada principal (`assets/img/fachada-escuela.jpg`), optimizada en nitidez, contraste y color.
-- Degradado azul marino institucional sobre la fotografía para garantizar lectura clara del título "Formación integral con conciencia ambiental, inclusión y valores", distintivo "De Kínder a 8° Básico" y botón "Últimas Noticias".
-- Incluye Visión, Misión, Sellos Educativos, Talleres Extraprogramáticos, Horarios Escolares y Contacto oficial.
+Contenido del paquete:
+- `index.html`: Estructura principal completa con portada institucional, Visión, Misión, Sellos Educativos, Talleres Extraprogramáticos, Horarios Escolares, Noticias y Contacto.
+- `css/styles.css`: Estilos institucionales con fondo azul marino de respaldo (`#051852`) y degradado de alto contraste sobre la fotografía de la escuela (`assets/img/fachada-escuela.jpg`).
+- `js/main.js`: Interactividad del menú móvil, pestañas de horarios (Lunes a Jueves / Viernes), modal de noticias y formulario de contacto.
+- `assets/img/fachada-escuela.jpg`: Fotografía real de la fachada de la escuela optimizada en nitidez, contraste y color.
+- `assets/img/emblema-ghm.svg` y `assets/img/logo-escuela.png`: Emblema oficial de la Escuela García Hurtado de Mendoza.

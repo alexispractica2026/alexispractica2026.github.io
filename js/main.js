@@ -33,7 +33,6 @@ const newsData = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  // Menú móvil
   const mobileMenuBtn = document.getElementById("mobile-menu-btn");
   const mobileMenu = document.getElementById("mobile-menu");
 
@@ -49,7 +48,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Pestañas de Horarios Escolares (Lunes a Jueves / Viernes)
   const scheduleBtns = document.querySelectorAll(".schedule-tab-btn");
   const schedulePanels = document.querySelectorAll(".schedule-panel");
 
@@ -70,7 +68,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Formulario de Contacto Principal
   const contactForm = document.getElementById("contact-form");
   const contactFeedback = document.getElementById("contact-feedback");
 
@@ -86,7 +83,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-// Funciones Globales para Modal de Noticias
 function openNewsModal(newsKey) {
   const data = newsData[newsKey];
   if (!data) return;
@@ -112,7 +108,6 @@ function closeNewsModal() {
   }
 }
 
-// Cerrar modal con tecla Escape
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeNewsModal();

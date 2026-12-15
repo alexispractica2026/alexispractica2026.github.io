@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Escuela García Hurtado de Mendoza | Rahue Alto, Osorno</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/emblema-ghm.svg" />
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -26,12 +24,11 @@
       }
     }
   </script>
-  <!-- Estilos Institucionales -->
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body class="antialiased">
 
-  <!-- Barra Superior Institucional con Dirección y Redes Oficiales -->
+  <!-- Barra Superior Institucional -->
   <div class="bg-ghmNavy text-white text-xs sm:text-sm py-2.5 px-4 border-b-2 border-ghmGold">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex flex-wrap items-center gap-4 sm:gap-6">
@@ -58,7 +55,6 @@
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur shadow-sm border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
-        <!-- Logo y Nombre -->
         <a href="#inicio" class="flex items-center gap-3.5 group">
           <img src="assets/img/emblema-ghm.svg" alt="Emblema Escuela García Hurtado de Mendoza" class="w-14 h-14 sm:w-16 sm:h-16 object-contain drop-shadow-sm transition-transform duration-300 group-hover:scale-105" />
           <div>
@@ -69,7 +65,6 @@
           </div>
         </a>
 
-        <!-- Enlaces Desktop -->
         <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-slate-700">
           <a href="#inicio" class="hover:text-ghmNavy transition-colors">Inicio</a>
           <a href="#nosotros" class="hover:text-ghmNavy transition-colors">Identidad y Sellos</a>
@@ -81,7 +76,6 @@
           </a>
         </nav>
 
-        <!-- Botón Menú Móvil -->
         <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2 rounded-lg text-ghmNavy hover:bg-slate-100">
           <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
@@ -90,7 +84,6 @@
       </div>
     </div>
 
-    <!-- Menú Móvil Desplegable -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
       <a href="#inicio" class="block py-2.5 px-3 rounded-lg font-bold text-slate-700 hover:bg-slate-50 hover:text-ghmNavy">Inicio</a>
       <a href="#nosotros" class="block py-2.5 px-3 rounded-lg font-bold text-slate-700 hover:bg-slate-50 hover:text-ghmNavy">Identidad y Sellos</a>
@@ -102,12 +95,10 @@
   </header>
 
   <!-- HERO PRINCIPAL CON FOTOGRAFÍA DE LA ESCUELA DE FONDO -->
-  <section id="inicio" class="hero-school-bg pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden text-white">
+  <section id="inicio" class="hero-school-bg bg-ghmNavyDark pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <!-- Columna Texto con Alto Contraste -->
         <div class="lg:col-span-7 space-y-6">
-          <!-- Distintivo Destacado Kínder a 8° Básico -->
           <div class="flex flex-wrap items-center gap-3">
             <div class="badge-kinder-octavo inline-flex items-center gap-2.5 text-white px-5 py-2 rounded-full">
               <span class="bg-ghmGold text-ghmNavy font-heading font-black text-xs uppercase px-2.5 py-0.5 rounded-full">Educación</span>
@@ -126,7 +117,6 @@
             En la <strong class="text-ghmGold">Escuela García Hurtado de Mendoza</strong> desarrollamos aprendizajes significativos desde <strong>Kínder hasta 8° Año Básico</strong>, fomentando el pensamiento reflexivo, crítico y creativo, el respeto a la diversidad y el compromiso con nuestra comunidad osornina.
           </p>
 
-          <!-- Botones de Acción -->
           <div class="flex flex-wrap items-center gap-4 pt-2">
             <a href="#noticias" class="btn-news-highlight inline-flex items-center gap-3 bg-gradient-to-r from-ghmRed to-[#b8040f] hover:from-[#c70510] hover:to-ghmRed text-white font-heading font-black text-base sm:text-lg px-8 py-4 rounded-full shadow-xl transition-all transform hover:-translate-y-1">
               <span class="relative flex h-3.5 w-3.5">
@@ -142,8 +132,7 @@
             </a>
           </div>
 
-          <!-- Sellos Rápidos con tarjeta translúcida legible -->
-          <div class="grid grid-cols-3 gap-4 pt-5 px-5 py-4 rounded-2xl bg-ghmNavyDark/75 backdrop-blur-md border border-white/15 max-w-xl">
+          <div class="grid grid-cols-3 gap-4 pt-5 px-5 py-4 rounded-2xl bg-ghmNavyDark/80 backdrop-blur-md border border-white/15 max-w-xl">
             <div>
               <span class="block font-heading font-black text-lg sm:text-2xl text-ghmGold">Kínder a 8°</span>
               <span class="text-xs sm:text-sm text-slate-200 font-semibold">Trayectoria Escolar</span>
@@ -159,7 +148,6 @@
           </div>
         </div>
 
-        <!-- Columna Derecha: Tarjeta Institucional con Emblema Oficial -->
         <div class="lg:col-span-5">
           <div class="bg-white/95 backdrop-blur-md text-slate-800 rounded-3xl p-8 sm:p-10 shadow-2xl border-4 border-ghmGold text-center relative overflow-hidden">
             <div class="absolute top-0 inset-x-0 h-2.5 bg-ghmNavy"></div>
@@ -189,7 +177,7 @@
     </div>
   </section>
 
-  <!-- IDENTIDAD INSTITUCIONAL: VISIÓN, MISIÓN, SELLOS EDUCATIVOS Y VALORES -->
+  <!-- IDENTIDAD INSTITUCIONAL -->
   <section id="nosotros" class="py-16 lg:py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -202,9 +190,7 @@
         </p>
       </div>
 
-      <!-- Visión y Misión -->
       <div class="grid lg:grid-cols-2 gap-8 mb-12">
-        <!-- Visión -->
         <div class="bg-ghmNavy text-white rounded-3xl p-8 sm:p-10 shadow-xl border-b-4 border-ghmGold card-lift">
           <div class="inline-flex items-center gap-2 bg-ghmGold text-ghmNavy font-heading font-black text-xs uppercase tracking-wider px-3.5 py-1 rounded-full mb-4">
             a) Visión
@@ -215,7 +201,6 @@
           </p>
         </div>
 
-        <!-- Misión -->
         <div class="bg-slate-50 rounded-3xl p-8 sm:p-10 border-2 border-ghmNavy/15 shadow-md card-lift">
           <div class="inline-flex items-center gap-2 bg-ghmRed text-white font-heading font-black text-xs uppercase tracking-wider px-3.5 py-1 rounded-full mb-4">
             b) Misión
@@ -227,11 +212,9 @@
         </div>
       </div>
 
-      <!-- Sellos Educativos -->
       <div class="mb-12">
         <h3 class="font-heading font-black text-2xl text-ghmNavy text-center mb-8">c) Sellos Educativos</h3>
         <div class="grid md:grid-cols-3 gap-8">
-          <!-- Sello 1 -->
           <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 card-lift">
             <div class="w-14 h-14 rounded-2xl bg-ghmNavy text-ghmGold flex items-center justify-center mb-5 shadow-md">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
@@ -242,7 +225,6 @@
             </p>
           </div>
 
-          <!-- Sello 2 -->
           <div class="bg-emerald-50/70 rounded-3xl p-8 border border-emerald-200 card-lift">
             <div class="w-14 h-14 rounded-2xl bg-emerald-700 text-white flex items-center justify-center mb-5 shadow-md">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -253,7 +235,6 @@
             </p>
           </div>
 
-          <!-- Sello 3 -->
           <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 card-lift">
             <div class="w-14 h-14 rounded-2xl bg-ghmRed text-white flex items-center justify-center mb-5 shadow-md">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
@@ -266,7 +247,6 @@
         </div>
       </div>
 
-      <!-- d) Valores y Competencias -->
       <div class="bg-gradient-to-r from-ghmNavy via-[#0e3296] to-ghmNavy rounded-3xl p-8 sm:p-10 text-white shadow-xl border-2 border-ghmGold flex flex-col md:flex-row items-center gap-6">
         <div class="w-16 h-16 rounded-2xl bg-ghmGold text-ghmNavy flex items-center justify-center shrink-0 shadow-lg">
           <svg class="w-9 h-9" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
@@ -295,7 +275,6 @@
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Taller 1: Gimnasia Rítmica -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between relative overflow-hidden">
           <div class="absolute top-0 inset-x-0 h-1.5 bg-ghmRed"></div>
           <div>
@@ -316,7 +295,6 @@
           </div>
         </div>
 
-        <!-- Taller 2: Forjadores Ambientales -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between relative overflow-hidden">
           <div class="absolute top-0 inset-x-0 h-1.5 bg-emerald-600"></div>
           <div>
@@ -337,7 +315,6 @@
           </div>
         </div>
 
-        <!-- Taller 3: Cómic y Dibujo -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between relative overflow-hidden">
           <div class="absolute top-0 inset-x-0 h-1.5 bg-ghmGold"></div>
           <div>
@@ -358,7 +335,6 @@
           </div>
         </div>
 
-        <!-- Taller 4: Futsal Niños y Niñas -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between relative overflow-hidden">
           <div class="absolute top-0 inset-x-0 h-1.5 bg-ghmNavy"></div>
           <div>
@@ -379,7 +355,6 @@
           </div>
         </div>
 
-        <!-- Taller 5: Básquetbol -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between relative overflow-hidden md:col-span-2 lg:col-span-2">
           <div class="absolute top-0 inset-x-0 h-1.5 bg-ghmRed"></div>
           <div class="grid sm:grid-cols-12 gap-6 items-center">
@@ -418,7 +393,6 @@
         </p>
       </div>
 
-      <!-- Selector de Jornada -->
       <div class="flex flex-wrap justify-center gap-3 mb-8">
         <button data-schedule="lunes-jueves" class="schedule-tab-btn active px-6 py-3 rounded-full font-heading font-bold text-sm sm:text-base border-2 border-slate-300 bg-white text-slate-700 transition-all cursor-pointer">
           Jornada Lunes a Jueves (08:05 - 15:30 hrs.)
@@ -428,7 +402,6 @@
         </button>
       </div>
 
-      <!-- Tabla Lunes a Jueves -->
       <div id="lunes-jueves" class="schedule-panel active bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
         <div class="bg-ghmNavy text-white px-6 py-4 flex items-center justify-between">
           <span class="font-heading font-extrabold text-lg">Lunes a Jueves</span>
@@ -482,7 +455,6 @@
         </div>
       </div>
 
-      <!-- Tabla Viernes -->
       <div id="viernes" class="schedule-panel bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
         <div class="bg-ghmNavy text-white px-6 py-4 flex items-center justify-between">
           <span class="font-heading font-extrabold text-lg">Viernes</span>
@@ -530,7 +502,7 @@
     </div>
   </section>
 
-  <!-- NOTICIAS Y ACTIVIDADES DE LA COMUNIDAD -->
+  <!-- NOTICIAS Y ACTIVIDADES -->
   <section id="noticias" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
@@ -546,7 +518,6 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        <!-- Noticia 1 -->
         <article class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm card-lift flex flex-col">
           <div class="relative h-52">
             <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=800&q=80" alt="Forjadores Ambientales" class="w-full h-full object-cover" />
@@ -566,7 +537,6 @@
           </div>
         </article>
 
-        <!-- Noticia 2 -->
         <article class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm card-lift flex flex-col">
           <div class="relative h-52">
             <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="Comunidad y Cultura" class="w-full h-full object-cover" />
@@ -586,7 +556,6 @@
           </div>
         </article>
 
-        <!-- Noticia 3 -->
         <article class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm card-lift flex flex-col">
           <div class="relative h-52">
             <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=800&q=80" alt="Deporte Escolar" class="w-full h-full object-cover" />
@@ -613,7 +582,6 @@
   <section id="contacto" class="py-16 lg:py-24 bg-white border-t border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-start">
-        <!-- Información Directa -->
         <div class="lg:col-span-5 space-y-6">
           <div class="flex items-center gap-4">
             <img src="assets/img/emblema-ghm.svg" alt="Emblema Escuela García Hurtado de Mendoza" class="w-20 h-20" />
@@ -624,7 +592,6 @@
           </div>
 
           <div class="space-y-4 pt-2">
-            <!-- Dirección -->
             <div class="flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border border-slate-200">
               <div class="w-10 h-10 rounded-xl bg-ghmNavy/10 text-ghmNavy flex items-center justify-center shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
@@ -635,7 +602,6 @@
               </div>
             </div>
 
-            <!-- Horario Secretaría -->
             <div class="flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border border-slate-200">
               <div class="w-10 h-10 rounded-xl bg-ghmNavy/10 text-ghmNavy flex items-center justify-center shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -647,7 +613,6 @@
               </div>
             </div>
 
-            <!-- Redes Sociales Oficiales -->
             <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
               <h4 class="font-heading font-bold text-ghmNavy text-sm">Redes Sociales Oficiales</h4>
               <div class="flex flex-col sm:flex-row gap-3">
@@ -664,7 +629,6 @@
           </div>
         </div>
 
-        <!-- Formulario de Contacto -->
         <div class="lg:col-span-7 bg-slate-50 rounded-3xl p-6 sm:p-10 shadow-lg border border-slate-200">
           <h3 class="font-heading font-black text-2xl text-ghmNavy mb-2">Envíanos un Mensaje</h3>
           <p class="text-slate-600 text-sm mb-6">¿Consultas sobre talleres, certificados o atención de apoderados? Escríbenos aquí.</p>
@@ -785,7 +749,6 @@
     </div>
   </div>
 
-  <!-- Script Principal -->
   <script src="js/main.js"></script>
 </body>
 </html>
