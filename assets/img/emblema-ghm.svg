@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <path id="topArc" d="M 62,200 A 138,138 0 1,1 338,200" />
+    <path id="bottomArc" d="M 48,205 A 152,152 0 0,0 352,205" />
+    <linearGradient id="helmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#d5dbe5"/>
+      <stop offset="100%" stop-color="#7f8fa6"/>
+    </linearGradient>
+    <linearGradient id="featherGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b3000c"/>
+      <stop offset="50%" stop-color="#e30613"/>
+      <stop offset="100%" stop-color="#ff4d57"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="200" cy="200" r="196" fill="#082578" stroke="#FFD400" stroke-width="5"/>
+  <circle cx="200" cy="200" r="188" fill="#082578" stroke="#FFD400" stroke-width="4"/>
+  <circle cx="200" cy="200" r="126" fill="#FFFFFF" stroke="#FFD400" stroke-width="6"/>
+  <circle cx="200" cy="200" r="121" fill="none" stroke="#082578" stroke-width="2.5"/>
+
+  <text fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="37" letter-spacing="5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">ESCUELA</textPath>
+  </text>
+
+  <text fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="23.5" letter-spacing="1.2">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">GARCÍA HURTADO DE MENDOZA</textPath>
+  </text>
+
+  <polygon points="44,173 48,184 60,184 50,191 54,202 44,195 34,202 38,191 28,184 40,184" fill="#FFD400"/>
+  <polygon points="356,173 360,184 372,184 362,191 366,202 356,195 346,202 350,191 340,184 352,184" fill="#FFD400"/>
+
+  <g transform="translate(0, 8)">
+    <path d="M 92,235 Q 145,222 200,242 Q 255,222 308,235 L 316,246 Q 255,232 200,252 Q 145,232 84,246 Z" fill="#082578"/>
+    <path d="M 102,192 Q 152,184 200,206 L 200,242 Q 150,222 95,234 Z" fill="#FFD400" stroke="#082578" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 298,192 Q 248,184 200,206 L 200,242 Q 250,222 305,234 Z" fill="#FFD400" stroke="#082578" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 114,203 Q 152,198 186,212 M 112,212 Q 150,207 186,221 M 110,221 Q 148,216 186,230" stroke="#082578" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M 286,203 Q 248,198 214,212 M 288,212 Q 250,207 214,221 M 290,221 Q 252,216 214,230" stroke="#082578" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <path d="M 155,238 C 190,175 235,120 315,92 C 295,148 250,192 175,235 Z" fill="url(#featherGrad)" stroke="#082578" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 235,134 L 245,144 M 255,120 L 266,131 M 275,108 L 285,118 M 225,168 L 213,162 M 248,152 L 236,145" stroke="#082578" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <path d="M 162,145 C 165,92 212,82 224,126 C 205,125 182,135 162,145 Z" fill="url(#helmGrad)" stroke="#082578" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 142,188 C 142,132 222,115 244,174 C 212,188 172,194 142,188 Z" fill="url(#helmGrad)" stroke="#082578" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 122,182 Q 186,206 258,170 Q 262,180 248,188 Q 186,218 124,192 Q 116,187 122,182 Z" fill="#d5dbe5" stroke="#082578" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <line x1="298" y1="104" x2="148" y2="246" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 156,232 L 134,262 L 164,240 Z" fill="#d5dbe5" stroke="#082578" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <path d="M 118,266 Q 200,286 282,266 L 274,298 Q 200,316 126,298 Z" fill="#FFFFFF" stroke="#082578" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 122,271 Q 200,290 278,271" fill="none" stroke="#FFD400" stroke-width="2.5"/>
+    <text x="200" y="296" text-anchor="middle" fill="#E30613" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="25" letter-spacing="2">OSORNO</text>
+  </g>
+</svg>
