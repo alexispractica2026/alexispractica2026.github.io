@@ -38,8 +38,15 @@ h1, h2, h3, h4, .font-heading {
 .hero-pattern {
   background-color: #f4f7fc;
   background-image:
-    radial-gradient(at 88% 12%, rgba(255, 212, 0, 0.22) 0px, transparent 50%),
+    radial-gradient(at 88% 12%, rgba(255, 212, 0, 0.24) 0px, transparent 50%),
     radial-gradient(at 10% 85%, rgba(8, 37, 120, 0.08) 0px, transparent 50%);
+}
+
+/* Distintivo Kínder a 8° Básico */
+.badge-kinder-octavo {
+  background: linear-gradient(135deg, #082578 0%, #163ba6 100%);
+  border: 2px solid #FFD400;
+  box-shadow: 0 8px 20px -4px rgba(8, 37, 120, 0.3);
 }
 
 /* Botón llamativo de Últimas Noticias */
@@ -60,19 +67,20 @@ h1, h2, h3, h4, .font-heading {
   box-shadow: 0 16px 32px -10px rgba(8, 37, 120, 0.16);
 }
 
-.tab-btn.active {
+/* Pestañas de Horarios Escolares */
+.schedule-tab-btn.active {
   background-color: var(--ghm-navy);
   color: #ffffff;
   border-color: var(--ghm-navy);
   box-shadow: 0 6px 16px rgba(8, 37, 120, 0.22);
 }
 
-.tab-panel {
+.schedule-panel {
   display: none;
   animation: fadeIn 0.35s ease;
 }
 
-.tab-panel.active {
+.schedule-panel.active {
   display: block;
 }
 
