@@ -6,3 +6,5 @@ Contenido del paquete:
 - `js/main.js`: Interactividad del menú móvil, pestañas de horarios (Lunes a Jueves / Viernes), modal de noticias y formulario de contacto.
 - `assets/img/fachada-escuela.jpg`: Fotografía real de la fachada de la escuela optimizada en nitidez, contraste y color.
 - `assets/img/emblema-ghm.svg` y `assets/img/logo-escuela.png`: Emblema oficial de la Escuela García Hurtado de Mendoza.
+
+#PARA MODIFICAR PAGINA PROMPTEAR QUE MODIFIQUE ZONAS ESPECIFICAS, SOLO PROMPTEAR CON GEMINI
